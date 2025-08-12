@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+            "jsx": "react-jsx",  // For React 18 and later
+
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["./src/*"]
+        }
+    }
+}
